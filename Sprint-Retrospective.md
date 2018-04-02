@@ -1,4 +1,4 @@
-##Sprint 2
+## Sprint 2
 What went well:
 -We have really good communication
 -We have a clear division of tasks and have each been working on these
